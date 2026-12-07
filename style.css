@@ -1,27 +1,62 @@
+* { box-sizing: border-box; }
 body {
   margin: 0;
-  padding: 24px;
-  background: #e4f3eb;
-  color: #14263d;
-  font-family: Arial, sans-serif;
+  min-height: 100vh;
+  min-height: 100svh;
+  padding: 22px;
+  display: grid;
+  place-items: center;
+  color: #203e36;
+  font-family: "Segoe UI", Arial, sans-serif;
+  background-color: #e6eee4;
+  background-image: radial-gradient(#b7c8b8 1px, transparent 1px);
+  background-size: 18px 18px;
 }
-
 main {
-  max-width: 480px;
-  margin: 40px auto;
-  padding: 24px;
-  background: white;
-  border: 1px solid #c8d7e8;
-  border-radius: 12px;
+  width: min(100%, 530px);
+  padding: clamp(18px, 5vw, 36px);
+  background: #fcfcf5;
+  border: 1px solid #bdcabe;
+  border-radius: 26px;
+  box-shadow: 0 5px 0 #c3d0c2, 0 22px 55px #233d3020;
 }
-
-button {
-  margin: 4px;
-  padding: 8px 14px;
-  cursor: pointer;
+header, .actions { display: flex; align-items: center; gap: 12px; }
+header { justify-content: space-between; flex-wrap: wrap; margin-bottom: 24px; }
+h1 { margin: 0; font-size: clamp(1.4rem, 4vw, 1.95rem); letter-spacing: -.04em; }
+small { color: #54695b; font-variant-numeric: tabular-nums; }
+section {
+  padding: 22px 24px 18px;
+  border-radius: 15px;
+  color: #ecffd9;
+  background: linear-gradient(135deg, #244c40, #112f28);
+  box-shadow: inset 0 2px 5px #0b241f80;
 }
-
+.label { font-size: .83rem; color: #c2d6c6; }
 output {
-  font-size: 1.5rem;
-  font-weight: bold;
+  display: block;
+  text-align: center;
+  font: 600 clamp(3rem, 16vw, 6.4rem)/1.35 Consolas, monospace;
+  overflow-wrap: anywhere;
 }
+.scale {
+  height: 9px;
+  background: repeating-linear-gradient(90deg, #839f8c 0 1px, transparent 1px 10px);
+  border-bottom: 1px solid #718e7c;
+}
+p { margin: 23px 0 15px; line-height: 1.5; color: #485e50; }
+.actions { flex-wrap: wrap; }
+button {
+  min-height: 50px;
+  border-radius: 12px;
+  border: 1px solid #b3c2b3;
+  background: #f5f8ef;
+  color: #203e36;
+  font: 600 1rem "Segoe UI", Arial, sans-serif;
+  cursor: pointer;
+  flex: 1 1 130px;
+}
+#increment { flex-grow: 1.6; background: #d2f581; border-color: #a7ca60; }
+button b { margin-right: 4px; font-size: 1.2em; }
+button:hover { filter: brightness(.96); }
+button:active { transform: translateY(2px); }
+button:focus-visible { outline: 3px solid #28684f; outline-offset: 3px; }

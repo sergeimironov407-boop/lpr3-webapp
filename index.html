@@ -9,12 +9,17 @@
 </head>
 <body>
   <main>
-    <h1>Учебный счётчик</h1>
-    <p>Нажмите кнопку, чтобы увеличить значение.</p>
-    <p>Значение: <output id="value" aria-live="polite">0</output></p>
-    <button id="increment" type="button">Увеличить</button>
-    <button id="reset" type="button">Сбросить</button>
-    <p id="version">Версия 1.0</p>
+    <header><h1>Учебный счётчик</h1><small>Версия 1.1</small></header>
+    <section aria-label="Показания счётчика">
+      <span class="label">Текущее значение</span>
+      <output id="value" aria-live="polite">0</output>
+      <div class="scale" aria-hidden="true"></div>
+    </section>
+    <p>Увеличьте значение, затем проверьте сброс.</p>
+    <div class="actions">
+      <button id="increment" type="button"><b aria-hidden="true">+</b> Увеличить</button>
+      <button id="reset" type="button"><b aria-hidden="true">↺</b> Сбросить</button>
+    </div>
   </main>
 </body>
 </html>
